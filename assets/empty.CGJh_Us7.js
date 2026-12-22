@@ -1,0 +1,1 @@
+import"./chunks/vue-i18n.O-AbLB6l.js";import{a2 as o,a3 as t,a4 as r,a5 as c}from"./framework.B2B6emlv.js";const n={};function a(s,_){const e=t("RouterView");return r(),c(e)}const f=o(n,[["render",a]]);export{f as default};

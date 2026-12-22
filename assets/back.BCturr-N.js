@@ -1,0 +1,1 @@
+import"./chunks/vue-i18n.O-AbLB6l.js";import{a as o}from"./chunks/vue-router.DtMDhIOo.js";function c(){const r=o();function e(){document.referrer&&document.referrer!==location.href?r.back():r.push("/")}return{back:e}}export{c as u};

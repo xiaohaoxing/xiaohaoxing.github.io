@@ -1,0 +1,1 @@
+import"./chunks/vue-i18n.O-AbLB6l.js";import{x as s}from"./YunCard.vue_vue_type_script_setup_true_lang.DOtz1qWw.js";import"./chunks/dayjs.CxVTK4mZ.js";import"./animation.CB9jd5Ec.js";const m="/assets/none.DLM1AMsD.jpg";function p(t,o=m){const r=t.target;r.setAttribute("data-src",r.src),r.src=o}function c(t){return s(t,{template:"YYYY-MM-DD HH:mm:ss"})}export{c as f,p as o};
